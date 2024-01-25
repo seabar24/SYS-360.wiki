@@ -31,7 +31,7 @@ Also, a screenshot of default users for each AMI:
 
 ![image](https://github.com/seabar24/SYS-360/assets/71162295/3e773ccc-da3a-49b4-99ad-803f8a5723c9)
 
-Script for doing Passwordless SSH for a new user: [Passwordless SSH](https://github.com/seabar24/Tech-Journal/blob/main/passwordless-ssh.sh)
+Script for doing Passwordless SSH for a new user: [Passwordless SSH](https://raw.githubusercontent.com/seabar24/Tech-Journal/main/passwordless-ssh.sh)
 
 A useful guide if you are running into trouble with signing in to your new user using your Key Pair in SSH. 
 
