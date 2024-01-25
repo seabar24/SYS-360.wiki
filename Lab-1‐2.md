@@ -21,6 +21,6 @@ From here, you select `Create Security Group`, for the purposes of this lab, sel
 ![image](https://github.com/seabar24/SYS-360/assets/71162295/b3c68da0-1860-484c-a693-fb042c94e06e)
 
 ** INBOUND RULES **
-- **HTTP - Anywhere**
-- **HTTPS - Anywhere**
-- **SSH - My IP**
+- **HTTP - Source: Anywhere**
+- **HTTPS - Source: Anywhere**
+- **SSH - Source: My IP**
