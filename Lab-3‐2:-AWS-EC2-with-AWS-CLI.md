@@ -1,8 +1,8 @@
 ## EC2 Describe-Instance Querying
 
-Windows Server 2022 AMI ID: ami-00d990e7e5ece7974
+`Windows Server 2022 AMI ID: ami-00d990e7e5ece7974`
 
-Ubuntu Server 22.04 LTS AMI ID: ami-0c7217cdde317cfec
+`Ubuntu Server 22.04 LTS AMI ID: ami-0c7217cdde317cfec`
 
 Useful source for querying in AWS CLI: 
 https://docs.aws.amazon.com/cli/latest/reference/ec2/describe-instances.html 
