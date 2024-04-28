@@ -82,12 +82,13 @@ Network Configs:
 
 Jump box to database server - successful ssh
 
-
+![image](https://github.com/seabar24/SYS-360/assets/71162295/480efb66-bf26-4c67-957a-585eab5c68d4)
 
 Web server to Database server - unsuccessful ssh
 
+![image](https://github.com/seabar24/SYS-360/assets/71162295/2d79a9df-5544-4d05-9c78-4013529098c7)
 
-Security Groups
+## Security Groups
 ### EC2 Web
 
 ![image](https://github.com/seabar24/SYS-360/assets/71162295/b4272e94-7555-4893-8719-5306c3a44b4d)
@@ -106,15 +107,15 @@ Security Groups
 
 ![image](https://github.com/seabar24/SYS-360/assets/71162295/5d8b1caa-edfe-48c9-8b0e-9c8e3d7947e7)
 
-Network ACL
+## Network ACL
 
-Public Subnet:
+### Public Subnet
 
 ![image](https://github.com/seabar24/SYS-360/assets/71162295/a6a6623e-c2c2-47ba-b2dc-4a46be7e47dc)
 
 ![image](https://github.com/seabar24/SYS-360/assets/71162295/9a633bb6-dad2-4fbd-b1ae-98882699b1e8)
 
-Private Subnet:
+### Private Subnet
 
 ![image](https://github.com/seabar24/SYS-360/assets/71162295/0586f8d3-252c-4ac0-ba17-c55649bc2042)
 
