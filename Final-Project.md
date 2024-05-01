@@ -161,5 +161,14 @@ This alarm will trigger when the CPU Utilization of EC2 Web is over 75%. In theo
 
 ## CloudTrail
 
+![image](https://github.com/seabar24/SYS-360/assets/71162295/7acbc79b-f926-42dd-a3f0-1dee8c85124b)
 
+### S3 Bucket Logging
 
+This logging event says that an AwsApiCall was from my account or the `voclab` account. And is essentially saying that I accessed the S3 Dashboard based on the event name of `GetStorageLensDashboardDataInternal`.
+
+![image](https://github.com/seabar24/SYS-360/assets/71162295/868f749c-54fe-4d9a-901f-0f1c32d85290)
+
+Similarly this one is a similar access log that says I tried to access a specific page on the AWS Console:
+
+![image](https://github.com/seabar24/SYS-360/assets/71162295/c4458509-f8c8-424c-a21c-d96aea0bb8af)
