@@ -125,8 +125,6 @@ Web server to Database server - unsuccessful ssh
 
 # Final Project Part 2
 
-CloudWatch
-
 ## CloudWatch Metrics
 
 ### EC2 Web
