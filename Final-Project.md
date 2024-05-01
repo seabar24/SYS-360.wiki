@@ -3,6 +3,8 @@ Overview for Final project
 
 ![image](https://github.com/seabar24/SYS-360/assets/71162295/fa08bd32-0df1-47a3-a61f-d50883273697)
 
+Web Server: http://52.204.104.204/
+
 ## VPC
 > Configuration for VPC for Part 1
 
@@ -122,3 +124,44 @@ Web server to Database server - unsuccessful ssh
 ![image](https://github.com/seabar24/SYS-360/assets/71162295/43b1a31f-824f-412a-a19c-66f09b601317)
 
 # Final Project Part 2
+
+CloudWatch
+
+## CloudWatch Metrics
+
+### EC2 Web
+
+![image](https://github.com/seabar24/SYS-360/assets/71162295/a0b6c908-23d1-4d3c-9d8b-8baacb3ce350)
+
+### EC2 Management
+
+![image](https://github.com/seabar24/SYS-360/assets/71162295/a7666f94-6edf-44db-9cae-b6bd4d085b32)
+
+### EC2-MySQL
+
+![image](https://github.com/seabar24/SYS-360/assets/71162295/7b4b9761-1a1c-4408-8193-44b87432915b)
+
+## CloudWatch Alarms
+
+### ICMP>=10
+
+This is an alarm set for EC2 Web, that if the threshold of packets sent to it is over 10, and alarm will go off.
+
+![image](https://github.com/seabar24/SYS-360/assets/71162295/cc88fa7a-1680-440b-8584-47ef97157a5e)
+
+### EC2-MySQL Failing
+
+This alarm will check for any system failings on the EC2-MySQL instance. This can be important especially since this is the Database for our Web Server and is vital for the backend.
+
+![image](https://github.com/seabar24/SYS-360/assets/71162295/ff940e3d-b823-421a-be79-09cc8d414946)
+
+### 75 CPU Utilization
+
+This alarm will trigger when the CPU Utilization of EC2 Web is over 75%. In theory, you could use this to then automatically load balance the web server via a load balancer/auto scaler.
+
+![image](https://github.com/seabar24/SYS-360/assets/71162295/c815573a-5124-4c39-bfa3-551743d45450)
+
+## CloudTrail
+
+
+
